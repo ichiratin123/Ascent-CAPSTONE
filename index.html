@@ -20,6 +20,32 @@
     <!-- tailwind -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
+    <!-- flowbite  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+
     <!-- main css  -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
@@ -27,6 +53,915 @@
     <!-- header  -->
 
     <!-- someFaq -->
+    <section class="faq__section lg:pt-15 lg:pb-15 pt-10 pb-10 mxy">
+      <div class="container">
+        <div class="grid lg:grid-cols-2 grid-cols-1 items-center gap-7.5">
+          <div class="max-w-[528px] lg:max-w-full mx-auto">
+            <img src="./img/faq/banner-1.png" alt="child with laptop" />
+          </div>
+          <div>
+            <div class="lg:max-w-[520px] pb-10 title my-20">
+              <p class="text-[19px] wow fadeInUp">Some Faq</p>
+              <h2
+                class="font-bold lg:text-[32px] md:text-[28px] text-2xl lg:leading-[130%] md:leading-[120%] leading-[110%] wow fadeInUp"
+                data-wow-delay=".3s"
+              >
+                Empowering Children Through Education Playful Mind
+              </h2>
+            </div>
+
+            <!-- according start -->
+            <div
+              id="accordion-collapse"
+              data-accordion="collapse"
+              class="mlr-10"
+            >
+              <!-- item1  -->
+              <div class="my-20">
+                <h2 id="accordion-collapse-heading-1">
+                  <button
+                    type="button"
+                    class="faq__btn flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-gray-200 gap-3 transition-all duration-500 dark:bg-transparent hover:bg-transparent dark:hover:bg-transparent aria-expanded:bg-transparent"
+                    data-accordion-target="#accordion-collapse-body-1"
+                    aria-expanded="true"
+                    aria-controls="accordion-collapse-body-1"
+                  >
+                    <span class="font-bold text-black text-[15px]"
+                      >Why do we have to go to school?</span
+                    >
+                    <span class="ml-3 text-xl leading-none select-none">
+                      <i class="fa-solid fa-plus icon-plus"></i>
+                      <i class="fa-solid fa-minus icon-minus"></i>
+                    </span>
+                  </button>
+                </h2>
+                <div
+                  id="accordion-collapse-body-1"
+                  class="hidden"
+                  aria-labelledby="accordion-collapse-heading-1"
+                >
+                  <div
+                    class="p-5 border border-t-0 border-gray-200 faq__content"
+                  >
+                    <p class="mb-2 text-gray-500">
+                      It is a long established fact that a reader will be
+                      distracted by the read content of a page when looking at
+                      its layout. Many desktop publish packages and web page
+                      editors now use Loremdefault model
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- item2 -->
+              <div class="my-20">
+                <h2 id="accordion-collapse-heading-2">
+                  <button
+                    type="button"
+                    class="faq__btn flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-gray-200 gap-3"
+                    data-accordion-target="#accordion-collapse-body-2"
+                    aria-expanded="false"
+                    aria-controls="accordion-collapse-body-2"
+                  >
+                    <span class="font-bold text-black text-[15px]"
+                      >Why do we have to go to school?</span
+                    >
+                    <span class="ml-3 text-xl leading-none select-none">
+                      <i class="fa-solid fa-plus icon-plus"></i>
+                      <i class="fa-solid fa-minus icon-minus"></i>
+                    </span>
+                  </button>
+                </h2>
+                <div
+                  id="accordion-collapse-body-2"
+                  class="hidden"
+                  aria-labelledby="accordion-collapse-heading-2"
+                >
+                  <div
+                    class="p-5 border border-t-0 border-gray-200 faq__content"
+                  >
+                    <p class="mb-2 text-gray-500">
+                      It is a long established fact that a reader will be
+                      distracted by the read content of a page when looking at
+                      its layout. Many desktop publish packages and web page
+                      editors now use Loremdefault model
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- item3  -->
+              <div class="mb-5">
+                <h2 id="accordion-collapse-heading-3">
+                  <button
+                    type="button"
+                    class="faq__btn flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-gray-200 gap-3"
+                    data-accordion-target="#accordion-collapse-body-3"
+                    aria-expanded="false"
+                    aria-controls="accordion-collapse-body-3"
+                  >
+                    <span class="font-bold text-black text-[15px]"
+                      >Why do we have to go to school?</span
+                    >
+                    <span class="ml-3 text-xl leading-none select-none">
+                      <i class="fa-solid fa-plus icon-plus"></i>
+                      <i class="fa-solid fa-minus icon-minus"></i>
+                    </span>
+                  </button>
+                </h2>
+                <div
+                  id="accordion-collapse-body-3"
+                  class="hidden"
+                  aria-labelledby="accordion-collapse-heading-3"
+                >
+                  <div
+                    class="p-5 border border-t-0 border-gray-200 faq__content"
+                  >
+                    <p class="mb-2 text-gray-500">
+                      It is a long established fact that a reader will be
+                      distracted by the read content of a page when looking at
+                      its layout. Many desktop publish packages and web page
+                      editors now use Loremdefault model
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- faq section end -->
+
+    <!-- meet  -->
+    <section class="meet__section lg:pt-15 lg:pb-15 pt-10 pb-10 mxy">
+      <div class="container">
+        <div class="text-center flex flex-col items-center title wow fadeInUp">
+          <p>Meet Our Professional</p>
+          <h1
+            class="lg:text-[32px] md:text-[28px] lg:leading-[130%] md:leading-[120%] leading-[110%] lg:max-w-[520px] wow fadeInUp"
+            data-wow-delay=".3s"
+          >
+            Joyful Journeys Childcare and the Of a Education
+          </h1>
+        </div>
+        <div class="meet__content lg:pt-15 pt-10">
+          <div class="grid grid-cols-1 lg:grid-cols-3 sm:grid-cols-2 gap-7.5">
+            <!-- item  -->
+            <div class="meet__item lg:p-10 p-7 mx-auto">
+              <img src="./img/team/professonal1.png" alt="" class="w-[80%]" />
+              <div class="meet_text">
+                <a href=""><h3>Jane Cooper</h3></a>
+                <p>Marketing Coordinator</p>
+              </div>
+              <div class="meet_icon">
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-pinterest-p"></i></a>
+              </div>
+            </div>
+            <!-- item  -->
+            <div class="meet__item mx-auto lg:p-[30px] pl-0">
+              <img src="./img/team/professonal2.png" alt="" class="w-[80%]" />
+              <div class="meet_text">
+                <a href=""><h3>Jane Cooper</h3></a>
+                <p>Marketing Coordinator</p>
+              </div>
+              <div class="meet_icon">
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-pinterest-p"></i></a>
+              </div>
+            </div>
+            <!-- item  -->
+            <div class="meet__item mx-auto lg:p-[30px] p-0">
+              <img src="./img/team/professonal3.png" alt="" class="w-[80%]" />
+              <div class="meet_text">
+                <a href=""><h3>Jane Cooper</h3></a>
+                <p>Marketing Coordinator</p>
+              </div>
+              <div class="meet_icon">
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-pinterest-p"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Meet section end -->
+
+    <!-- student  -->
+    <section class="lg:pt-15 lg:pb-15 pb-10 pt-10">
+      <div class="bg-[#FFF0E5] lg:py-[120px] py-20 relative z-[1]">
+        <div class="container">
+          <div
+            class="grid grid-cols-1 md:grid-cols-[37%_auto] items-center gap-6 md:gap-10 xl:gap-20"
+          >
+            <!-- left side start -->
+            <div>
+              <div class="lg:max-w-[460px] title">
+                <p>Student knowledge</p>
+                <h2
+                  class="font-bold lg:text-[32px] md:text-[28px] text-2xl lg:leading-[130%] md:leading-[120%] leading-[110%] wow fadeInUp"
+                  data-wow-delay=".3s"
+                >
+                  Knowledge for All learn design Excellence for Everyone
+                </h2>
+                <p class="pt-5 pb-7.5">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit platea
+                  the osr of a proin mollis pretium facilisi in, ligula volutpat
+                </p>
+                <a
+                  href=""
+                  class="btn-rounded-full bg-[#ED145B] hover:border-[#ED145B] hover:text-[#ED145B]"
+                  >Learn More</a
+                >
+              </div>
+            </div>
+            <!-- left side end -->
+            <!-- right side start -->
+            <div
+              class="relative flex justify-center flex-wrap sm:flex-nowrap lg:justify-between md:gap-7.5 sm:gap-4 gap-3"
+            >
+              <div
+                class="mt-[110px] flex flex-col items-end md:gap-7.5 sm:gap-4 gap-3"
+              >
+                <div
+                  class="bg-[#0A6375] rounded-[10px] xl:py-20 lg:py-10 py-7 xl:px-[85px] lg:px-10 md:px-6 px-5 lg:max-w-[300px] max-w-[190px] max-h-[300px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[140%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>1-2</span> <br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+                <div
+                  class="bg-[#F7941E] rounded-[10px] xl:py-[53px] lg:py-9 py-7 xl:px-10 lg:px-8 md:px-6 px-5 max-w-[190px] max-h-[190px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[130%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>9-11</span> <br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+              </div>
+              <div class="flex flex-col md:gap-7.5 sm:gap-4 gap-3">
+                <div
+                  class="bg-[#1CBBB4] rounded-[10px] xl:py-[53px] lg:py-9 py-7 xl:px-10 lg:px-8 md:px-6 px-5 max-w-[190px] max-h-[190px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[130%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>3-5</span><br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+                <div
+                  class="bg-[#ED145B] rounded-[10px] xl:py-[53px] lg:py-9 py-7 xl:px-10 lg:px-8 md:px-6 px-5 max-w-[190px] max-h-[190px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[130%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>6-8</span> <br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+                <div
+                  class="bg-[#73BE48] rounded-[10px] xl:py-[53px] lg:py-9 py-7 xl:px-10 lg:px-8 md:px-6 px-5 max-w-[190px] max-h-[190px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[130%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>16-18</span> <br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+              </div>
+              <div class="self-center">
+                <div
+                  class="bg-[#F7941E] rounded-[10px] xl:py-[53px] lg:py-9 py-7 xl:px-10 lg:px-8 md:px-6 px-5 max-w-[190px] max-h-[190px]"
+                >
+                  <h5
+                    class="font-nunito text-white lg:text-[32px] md:text-2xl text-xl font-bold leading-[130%] text-center lg:max-w-[111px] md:max-w-25 max-w-20"
+                  >
+                    <span>12-15</span> <br />
+                    <span>Years</span>
+                  </h5>
+                </div>
+              </div>
+            </div>
+            <!-- right side end -->
+          </div>
+        </div>
+        <!-- shap -->
+        <div
+          class="absolute 2xl:left-15 left-0 bottom-0 z-[-1] xl:block hidden"
+        >
+          <img src="./img/shapes/knowledge-lshpe.png" alt="tree" />
+        </div>
+        <div
+          class="absolute 2xl:top-[120px] lg:top-16 top-5 right-[67px] 2xl:w-auto lg:w-48 w-32 animate-left-right"
+        >
+          <img src="./img/shapes/knowledge-animal.png" alt="animal" />
+        </div>
+        <!-- shap -->
+      </div>
+    </section>
+    <!-- student section end -->
+
+    <!-- client  -->
+    <section class="lg:pt-15 lg:pb-15 pt-10 pb-10 testimonial mxy">
+      <div class="container">
+        <div
+          class="flex lg:flex-row flex-col justify-between lg:items-center gap-4 lg:pb-15 pb-10 py-10"
+        >
+          <div class="lg:max-w-[410px] title">
+            <p class="text-[19px] wow fadeInUp">Clients Testimonial</p>
+            <h2
+              class="font-bold lg:text-[32px] md:text-[28px] text-2xl lg:leading-[130%] md:leading-[120%] leading-[110%] wow fadeInUp"
+              data-wow-delay=".3s"
+            >
+              Unlocking the Power of Wonderworks Child
+            </h2>
+          </div>
+          <p class="lg:max-w-[410px] text-[#686868]">
+            Use receiving accounts a number a currencies and get paid like a
+            local Use receivin accounts a number paid the most beautiful think
+          </p>
+        </div>
+        <div
+          class="relative z-0 lg:min-h-[420px] md:min-h-[360px] min-h-[300px] after:content-[''] after:absolute after:inset-y-0 after:left-0 xl:after:right-[410px] md:after:right-[310px] after:right-[100px] after:bg-[url('./img/test/bg-img.png')] after:bg-cover after:bg-center after:rounded-[14px] after:z-0"
+        >
+          <div
+            class="absolute inset-0 z-10 flex items-center justify-center lg:justify-end lg:pr-8 pointer-events-none lg:translate-x-[300px]"
+          >
+            <div
+              class="pointer-events-auto max-w-[630px] w-[92%] sm:w-[85%] lg:w-[630px] rounded-[10px] shadow-[0_0_60px_0_rgba(0,0,0,0.05)] p-5 lg:p-10 swiper testimonial-swiper"
+            >
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <!-- card start -->
+                  <div class="lg:p-10 sm:p-8 py-8 sm:py-0 sm:-mr-10">
+                    <div
+                      class="bg-white border border-[#F2F2F2] lg:p-15 md:p-5 p-3 max-w-[630px] w-full rounded-[10px] ml-auto shadow-[0px_0px_60px_0px_rgba(0,0,0,0.05)] test__card"
+                    >
+                      <div
+                        class="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5"
+                      >
+                        <div class="flex items-center gap-5">
+                          <img src="./img/test/user-1.png" alt="bg-img" />
+                          <div>
+                            <h5
+                              class="md:text-2xl text-xl font-semibold md:leading-[140%]"
+                            >
+                              Shakib Al Hasan
+                            </h5>
+                            <p class="text-[#686868]">Marketing Manager</p>
+                          </div>
+                        </div>
+                        <div class="absolute right-0 z-[-1]">
+                          <img
+                            src="./img/test/quotation.png"
+                            alt="quotation"
+                            class="lg:w-auto w-9"
+                          />
+                        </div>
+                      </div>
+                      <p class="text-[#686868] pxy-20">
+                        Their product exceeded his my routi expectations. The
+                        the quality and attention to detail a the a most
+                        outstanding and it has become an essential most a
+                        education the man who can do
+                      </p>
+                      <ul class="flex items-center gap-1 lg:pt-10 pt-5">
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-regular fa-star text-muted-foreground opacity-30 text-xl"
+                          ></i>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <!-- card end -->
+                </div>
+                <div class="swiper-slide">
+                  <!-- card start -->
+                  <div class="lg:p-10 sm:p-8 py-8 sm:py-0 sm:-mr-10">
+                    <div
+                      class="bg-white border border-[#F2F2F2] lg:p-15 md:p-5 p-3 max-w-[630px] w-full rounded-[10px] ml-auto shadow-[0px_0px_60px_0px_rgba(0,0,0,0.05)] test__card"
+                    >
+                      <div
+                        class="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5"
+                      >
+                        <div class="flex items-center gap-5">
+                          <img src="./img/test/user-1.png" alt="bg-img" />
+                          <div>
+                            <h5
+                              class="md:text-2xl text-xl font-semibold md:leading-[140%]"
+                            >
+                              Shakib Al Hasan
+                            </h5>
+                            <p class="text-[#686868]">Marketing Manager</p>
+                          </div>
+                        </div>
+                        <div class="absolute right-0 z-[-1]">
+                          <img
+                            src="./img/test/quotation.png"
+                            alt="quotation"
+                            class="lg:w-auto w-9"
+                          />
+                        </div>
+                      </div>
+                      <p class="text-[#686868] pxy-20">
+                        Their product exceeded his my routi expectations. The
+                        the quality and attention to detail a the a most
+                        outstanding and it has become an essential most a
+                        education the man who can do
+                      </p>
+                      <ul class="flex items-center gap-1 lg:pt-10 pt-5">
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-regular fa-star text-muted-foreground opacity-30 text-xl"
+                          ></i>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <!-- card end -->
+                </div>
+                <div class="swiper-slide">
+                  <!-- card start -->
+                  <div class="lg:p-10 sm:p-8 py-8 sm:py-0 sm:-mr-10">
+                    <div
+                      class="bg-white border border-[#F2F2F2] lg:p-15 md:p-5 p-3 max-w-[630px] w-full rounded-[10px] ml-auto shadow-[0px_0px_60px_0px_rgba(0,0,0,0.05)] test__card"
+                    >
+                      <div
+                        class="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5"
+                      >
+                        <div class="flex items-center gap-5">
+                          <img src="./img/test/user-1.png" alt="bg-img" />
+                          <div>
+                            <h5
+                              class="md:text-2xl text-xl font-semibold md:leading-[140%]"
+                            >
+                              Shakib Al Hasan
+                            </h5>
+                            <p class="text-[#686868]">Marketing Manager</p>
+                          </div>
+                        </div>
+                        <div class="absolute right-0 z-[-1]">
+                          <img
+                            src="./img/test/quotation.png"
+                            alt="quotation"
+                            class="lg:w-auto w-9"
+                          />
+                        </div>
+                      </div>
+                      <p class="text-[#686868] pxy-20">
+                        Their product exceeded his my routi expectations. The
+                        the quality and attention to detail a the a most
+                        outstanding and it has become an essential most a
+                        education the man who can do
+                      </p>
+                      <ul class="flex items-center gap-1 lg:pt-10 pt-5">
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-solid fa-star text-[#F7941E] text-xl"
+                          ></i>
+                        </li>
+                        <li>
+                          <i
+                            class="fa-regular fa-star text-muted-foreground opacity-30 text-xl"
+                          ></i>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <!-- card end -->
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="testimonial-pagination"></div> -->
+        </div>
+      </div>
+    </section>
+    <!-- client section end -->
+
+    <!-- blog  -->
+    <section class="blog__section lg:pt-15 lg:pb-15 pt-10 pb-10 mxy">
+      <div class="blog__background lg:py-[120px] py-20">
+        <div class="container">
+          <div class="title lg:max-w-[630px] pxy">
+            <p>Latest Blog And News</p>
+            <h1>
+              Wonderworks Child Development Center Discovery Kids Preschool
+            </h1>
+          </div>
+          <div class="blog__content grid lg:grid-cols-2 grid-cols-1 gap-7.5">
+            <div class="blog__left flex flex-col gap-7.5">
+              <div
+                class="bg-white rounded-[10px] p-2.5 flex sm:flex-row flex-col sm:items-center gap-5 blog__card wow fadeInUp"
+                data-wow-delay=".3s"
+              >
+                <div class="w-full sm:max-w-[150px]">
+                  <img
+                    src="./img/blog/blog-1.png"
+                    alt="blog-img-1"
+                    class="w-full h-full object-cover rounded-md"
+                  />
+                </div>
+                <div>
+                  <div class="lg:pb-5 md:pb-4 pb-3 flex items-center gap-5">
+                    <p>
+                      <i
+                        class="fa-regular fa-calendar-days text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]"
+                        >October 19, 2023</small
+                      >
+                    </p>
+                    <p>
+                      <i
+                        class="fa-regular fa-user text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]">By admin</small>
+                    </p>
+                  </div>
+                  <h3 class="lg:max-w-[370px] mxy-10">
+                    <a
+                      href=""
+                      class="md:text-2xl text-xl md:leading-[141%] leading-[120%] font-semibold blog__title"
+                      >Empowering Children Through Education the a Igniting</a
+                    >
+                  </h3>
+                  <a
+                    href=""
+                    class="inline-flex items-center gap-2.5 lg:mt-6 mt-4 blog__hover mxy-10"
+                  >
+                    <span class="text-[14px]">Read More</span>
+                    <span class="blog__moveRight">
+                      <i class="fa-solid fa-arrow-right text-[14px]"></i
+                    ></span>
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="bg-white rounded-[10px] p-2.5 flex sm:flex-row flex-col sm:items-center gap-5 blog__card wow fadeInUp"
+                data-wow-delay=".3s"
+              >
+                <div class="w-full sm:max-w-[150px]">
+                  <img
+                    src="./img/blog/blog-2.png"
+                    alt="img"
+                    class="w-full h-full object-cover rounded-md"
+                  />
+                </div>
+                <div>
+                  <div class="lg:pb-5 md:pb-4 pb-3 flex items-center gap-5">
+                    <p>
+                      <i
+                        class="fa-regular fa-calendar-days text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]"
+                        >October 19, 2023</small
+                      >
+                    </p>
+                    <p>
+                      <i
+                        class="fa-regular fa-user text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]">By admin</small>
+                    </p>
+                  </div>
+                  <h3 class="lg:max-w-[370px] mxy-10">
+                    <a
+                      href=""
+                      class="md:text-2xl text-xl md:leading-[141%] leading-[120%] font-semibold blog__title"
+                      >Empowering Children Through Education the a Igniting</a
+                    >
+                  </h3>
+                  <a
+                    href=""
+                    class="inline-flex items-center gap-2.5 lg:mt-6 mt-4 blog__hover mxy-10"
+                  >
+                    <span class="text-[14px]">Read More</span>
+                    <span class="blog__moveRight">
+                      <i class="fa-solid fa-arrow-right text-[14px]"></i
+                    ></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="blog__right">
+              <div
+                class="bg-white rounded-[10px] flex flex-col items-start gap-5 blog__card h-full wow fadeInUp"
+                data-wow-delay=".3s"
+              >
+                <div class="w-full">
+                  <img
+                    src="./img/blog/blog-3.png"
+                    alt="blog-img-3"
+                    class="w-full"
+                  />
+                </div>
+                <div class="px-10 pb-10 pl-20">
+                  <div class="lg:pb-5 md:pb-4 pb-3 flex items-center gap-5">
+                    <p>
+                      <i
+                        class="fa-regular fa-calendar-days text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]"
+                        >October 19, 2023</small
+                      >
+                    </p>
+                    <p>
+                      <i
+                        class="fa-regular fa-user text-[#1CBBB4] mr-1 inline-block"
+                      ></i
+                      ><small class="gray_text text-[12px]">By admin</small>
+                    </p>
+                  </div>
+                  <h3 class="mxy-10">
+                    <a
+                      href=""
+                      class="md:text-2xl text-xl md:leading-[141%] leading-[120%] font-semibold blog__title"
+                      >Empowering Children Through Education the a Igniting</a
+                    >
+                  </h3>
+                  <a
+                    href=""
+                    class="inline-flex items-center gap-2.5 lg:mt-6 mt-4 blog__hover mxy-10"
+                  >
+                    <span class="text-[14px]">Read More</span>
+                    <span class="blog__moveRight">
+                      <i class="fa-solid fa-arrow-right text-[14px]"></i
+                    ></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- blog section end -->
+
+    <!-- getConnect section start -->
+    <section
+      class="bg-[linear-gradient(180deg,_rgba(238,255,200,0.00)_0%,_#E9FFB6_100%)] overflow-x-hidden connect__section"
+    >
+      <div class="connect__bg">
+        <div class="bg-bottom bg-no-repeat bg-contain bg-newsletter-banner">
+          <div class="container">
+            <div
+              class="flex lg:flex-row flex-col lg:items-center justify-between gap-7.5"
+            >
+              <div
+                class="max-w-[598px] w-full order-1 lg:order-0 connect__move"
+              >
+                <div
+                  class="bg-[url('./img/shapes/egg-shap.png')] bg-no-repeat bg-bottom bg-contain flex justify-center lg:justify-end"
+                >
+                  <img
+                    src="./img/news/student.png"
+                    alt="student-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+              <div class="lg:max-w-[530px] order-0 lg:order-1 title">
+                <p
+                  class="text-[19px] text-muted-foreground wow fadeInUp"
+                  style="color: black"
+                >
+                  Get Connected
+                </p>
+                <h2
+                  class="font-bold lg:text-[32px] md:text-[28px] text-2xl lg:leading-[130%] md:leading-[120%] leading-[110%] my-20 wow fadeInUp"
+                  data-wow-delay=".3s"
+                >
+                  Education That Sparks Imaginat Nurturing Curiosity Inspire
+                </h2>
+                <div class="relative lg:mt-10 mt-5 connect__form">
+                  <input
+                    type="text"
+                    placeholder="Enter Your Email"
+                    class="rounded-[10px] border border-black pl-6 lg:py-7 py-4 max-h-20 w-full connect__input outline-none focus:outline-none focus:ring-0 focus:border-black"
+                  />
+                  <button
+                    class="bg-[#F7941E] text-white rounded-[10px] absolute right-[10px] top-1/2 -translate-y-1/2 btn"
+                  >
+                    <span>Submit</span> <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- getConnect section end -->
+
+    <!-- footer  -->
+    <footer class="pt-[70px] relative">
+      <div class="container">
+        <div
+          class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 justify-between gap-7.5 footer__top"
+        >
+          <!-- compnay info start -->
+          <div class="wow fadeInUp footer__info" data-wow-delay=".3s">
+            <a href="" class="flex items-center gap-1">
+              <img src="./img/logo.png" alt="img" />
+              <span class="font-bold text-3xl">Ascent</span>
+            </a>
+            <p class="pt-4 text-[#686868]">
+              Yes, there are many notable ma corporate the a od businesses
+              Informati worldwide
+            </p>
+            <ul class="flex items-center gap-5 pt-7.5">
+              <li>
+                <a
+                  href=""
+                  class="rounded-md w-9 h-9 flex items-center justify-center bg-[#FFF0E5] hover:text-white hover:bg-[#73BE48] transition-all duration-500"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href=""
+                  class="rounded-md w-9 h-9 flex items-center justify-center bg-[#FFF0E5] hover:text-white hover:bg-[#73BE48] transition-all duration-500"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href=""
+                  class="rounded-md w-9 h-9 flex items-center justify-center bg-[#FFF0E5] hover:text-white hover:bg-[#73BE48] transition-all duration-500"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href=""
+                  class="rounded-md w-9 h-9 flex items-center justify-center bg-[#FFF0E5] hover:text-white hover:bg-[#73BE48] transition-all duration-500"
+                  ><i class="fa-brands fa-pinterest-p"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <!-- compnay info end -->
+          <!-- pages link start -->
+          <div class="wow fadeInUp" data-wow-delay=".5s">
+            <h3 class="text-2xl font-semibold my-20">Pages</h3>
+            <ul class="flex flex-col gap-[15px] pt-5">
+              <li>
+                <a href="" class="text-[#686868] footer__move">About Us</a>
+              </li>
+              <li>
+                <a href="" class="text-[#686868] footer__move"
+                  >Latest Service</a
+                >
+              </li>
+              <li>
+                <a href="" class="text-[#686868] footer__move"
+                  >Latest Blog And News</a
+                >
+              </li>
+              <li>
+                <a href="" class="text-[#686868] footer__move">FAQ</a>
+              </li>
+              <li>
+                <a href="" class="text-[#686868] footer__move"
+                  >Our Creative Team Member</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- pages link end -->
+          <!-- contact link start -->
+          <div class="wow fadeInUp" data-wow-delay=".5s">
+            <h3 class="text-2xl font-semibold my-20">Contact</h3>
+            <ul class="flex flex-col gap-[15px] pt-5">
+              <li>
+                <p class="text-[#686868] flex items-center gap-4">
+                  <span
+                    class="w-11 h-11 rounded-full border border-gray-200 flex justify-center items-center text-[#73BE48]"
+                    ><i class="fa-solid fa-location-dot"></i
+                  ></span>
+                  <span class="max-w-[168px]"
+                    >1179 KFC Road, Lisbon, Portugal</span
+                  >
+                </p>
+              </li>
+              <li>
+                <p class="text-[#686868] flex items-center gap-4">
+                  <span
+                    class="w-11 h-11 rounded-full border border-gray-200 flex justify-center items-center text-[#73BE48]"
+                    ><i class="fa-solid fa-envelope"></i
+                  ></span>
+                  <a href="">Sakib23@gmail.com</a>
+                </p>
+              </li>
+              <li>
+                <p class="text-[#686868] flex items-center gap-4">
+                  <span
+                    class="w-11 h-11 rounded-full border border-gray-200 flex justify-center items-center text-[#73BE48]"
+                    ><i class="fa-solid fa-phone"></i
+                  ></span>
+                  <a href="">012547892354</a>
+                </p>
+              </li>
+            </ul>
+          </div>
+          <!-- contact link end -->
+        </div>
+        <div class="pt-[75px] overflow-x-hidden footer__bottom">
+          <div
+            class="flex lg:flex-row flex-col justify-between lg:items-center pt-7.5 pb-8 border-t border-t-white border-opacity-20"
+          >
+            <p class="wow fadeInLeft text-[#686868]" data-wow-delay=".3s">
+              © <a href="">Yoursitename</a> 2024 | All Rights Reserved
+            </p>
+            <ul
+              class="flex items-center gap-7.5 wow fadeInRight"
+              data-wow-delay=".3s"
+            >
+              <li><a href="">Trams & Condition</a></li>
+              <li><a href="">Privacy Policy</a></li>
+              <li><a href="">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div
+        id="scroll-up"
+        class="absolute bottom-20 xl:right-[200px] right-[190px] w-12.5 h-12.5 rounded-full bg-[#F7941E] text-white flex justify-center items-center border-[3px] border-white cursor-pointer footer__arrow"
+      >
+        <i class="fa-solid fa-arrow-up"></i>
+      </div>
+    </footer>
 
     <!-- jquery  -->
     <script
@@ -50,5 +985,24 @@
     <script>
       new WOW().init();
     </script>
+
+    <!-- flowbite  -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <!-- swiper  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".swiper", {
+        speed: 300,
+        spaceBetween: 100,
+        loop: true,
+        autoplay: {
+          delay: 3000,
+        },
+      });
+    </script>
+
+    <!-- main js  -->
+    <script src="./js/main.js"></script>
   </body>
 </html>
